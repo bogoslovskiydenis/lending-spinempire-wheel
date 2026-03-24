@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Wix Madefor Text', sans-serif;
+    color: #010101;
+    background-color: #ffffff;
+}
